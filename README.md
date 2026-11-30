@@ -2,17 +2,19 @@
 
 ## 👋 Hi, ich bin P-otato
 
-- 🎮 Ich baue gerade: **TODO – dein aktuelles Spiel/Projekt**
-- 🌱 Ich lerne: **TODO**
-- 💬 Frag mich nach: **TODO**
-- 📫 Erreichbar über: **TODO**
+> Ich baue Spiele und KI-Tools – und modde Claude nebenbei.
+
+- 🎮 Ich baue gerade: **Game Development und KI-Tools**
+- 🌱 Ich lerne: **Claude Modding, Vue**
+- 📫 Erreichbar über: **GitHub Issues**
 
 ## 🛠️ Tech Stack
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white)
-<!-- TODO: weitere Badges, z.B. Unity, Godot, C#, Python: https://img.shields.io -->
+**Sprachen & Frameworks**  
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ## 📊 GitHub Stats
 

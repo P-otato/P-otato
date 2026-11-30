@@ -16,8 +16,8 @@
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-## 📈 Aktivität
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=P-otato&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%">
+  <img src="https://raw.githubusercontent.com/P-otato/P-otato/output/snake-dark.svg" alt="Contribution Snake" width="100%">
 </p>

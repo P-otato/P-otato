@@ -20,7 +20,7 @@ future = [datetime.date.fromisocalendar(year, w, 1) > today for w in kw]  # not 
 
 COLS, ROWS, B, R, M = 13, 4, 40, 12, 14          # columns, rows, block size, road width, margin
 P = B + R
-LEG = 74                                          # legend strip height
+LEG = 46                                          # legend strip height
 W, H = M * 2 + COLS * P - R, M * 2 + ROWS * P - R + LEG
 TIERS = [(0, "0"), (1, "1–4"), (2, "5–14"), (3, "15–29"), (4, "30+")]
 def tier(n): return 0 if n == 0 else 1 if n < 5 else 2 if n < 15 else 3 if n < 30 else 4
@@ -78,10 +78,5 @@ for t, label in TIERS:
                  f'<circle cx="{x + 7}" cy="{ly + 8}" r="2.4" fill="#3f6b2f"/><circle cx="{x + 15}" cy="{ly + 15}" r="2.4" fill="#3f6b2f"/>')
     s.append(f'<text x="{x + 28}" y="{ly + 15}" fill="#e2e8f0" font-size="12">{label}</text>')
     x += 28 + 8 * len(label) + 22
-ly += 30  # second legend row
-s.append(f'<rect x="{M}" y="{ly + 4}" width="14" height="7" rx="2" fill="#facc15"/>'
-         f'<text x="{M + 20}" y="{ly + 12}" fill="#e2e8f0" font-size="12">Autos = Verkehr</text>')
-s.append(f'<rect x="{M + 130}" y="{ly}" width="22" height="22" rx="3" fill="url(#hz)"/>'
-         f'<text x="{M + 158}" y="{ly + 15}" fill="#e2e8f0" font-size="12">Baustelle = Woche noch nicht gebaut</text>')
 s.append("</svg>")
 open(out, "w", encoding="utf-8").write("\n".join(s))

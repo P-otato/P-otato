@@ -1,12 +1,15 @@
 """Render weekly contributions as a small city with cars and a legend (stdlib + gh CLI only)."""
-import json, random, subprocess, sys
+import datetime, json, random, subprocess, sys
 
 user, out = sys.argv[1], sys.argv[2]
-q = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionCount}}}}}}'
+q = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionCount date}}}}}}'
 raw = subprocess.run(["gh", "api", "graphql", "-f", f"query={q}", "-f", f"u={user}"],
                      check=True, capture_output=True, text=True).stdout
 weeks = json.loads(raw)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-counts = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks][-52:]  # 52 weeks = 4 rows x 13
+weeks = weeks[-52:]  # 52 weeks = 4 rows x 13
+counts = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks]
+# street name = ISO calendar week of the block (Monday of that week)
+kw = [datetime.date.fromisoformat(w["contributionDays"][-1]["date"]).isocalendar()[1] for w in weeks]
 
 COLS, ROWS, B, R, M = 13, 4, 40, 12, 14          # columns, rows, block size, road width, margin
 P = B + R
@@ -34,6 +37,9 @@ s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
      f'<rect width="{W}" height="{H}" rx="12" fill="#3b3f46"/>']
 for i, n in enumerate(counts):
     s.append(block(M + (i % COLS) * P, M + (i // COLS) * P, tier(n), rnd))
+
+for i, n in enumerate(kw):  # week number printed on the road above each block
+    s.append(f'<text x="{M + (i % COLS) * P + B / 2}" y="{M + (i // COLS) * P - 3}" fill="#cbd5e1" fill-opacity=".85" font-size="8" text-anchor="middle">KW{n}</text>')
 
 CARS = ["#facc15", "#ef4444", "#f8fafc", "#38bdf8", "#fb923c"]
 for r in range(ROWS + 1):                         # horizontal streets

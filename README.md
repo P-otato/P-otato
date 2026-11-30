@@ -16,8 +16,8 @@
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-## 🏙️ Potato City
+## 🏙️ Contribution City
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/P-otato/P-otato/output/city.svg" alt="Potato City – jeder Commit baut die Stadt weiter" width="100%">
+  <img src="https://raw.githubusercontent.com/P-otato/P-otato/output/city.svg" alt="Contribution City – jeder Commit baut die Stadt weiter" width="100%">
 </p>
